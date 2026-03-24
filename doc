@@ -1,0 +1,37 @@
+Device
+   |
+   | SNMP Trap
+   v
+udp_listener.cpp
+   |
+   v
+trap_parser.cpp
+   |
+   v
+event_builder.cpp
+   |
+   v
+event_queue.cpp
+   |
+   v
+sender.cpp
+   |
+   v
+PHP Socket Server :9000
+
+
+
+trap_collector/
+│
+├── main.cpp
+├── udp_listener.cpp
+├── udp_listener.h
+├── trap_parser.cpp
+├── trap_parser.h
+├── event_builder.cpp
+├── event_builder.h
+├── event_queue.cpp
+├── event_queue.h
+├── sender.cpp
+├── sender.h
+└── config.h
